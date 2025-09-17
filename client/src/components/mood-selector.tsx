@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { MOODS } from "@/lib/quotes";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
@@ -81,10 +81,12 @@ export default function MoodSelector() {
   };
 
   // Initialize state from existing data
-  if (todayMood && !selectedMood) {
-    setSelectedMood(todayMood.mood);
-    setIntensity(todayMood.intensity);
-  }
+  useEffect(() => {
+    if (todayMood && !selectedMood) {
+      setSelectedMood(todayMood.mood);
+      setIntensity(todayMood.intensity);
+    }
+  }, [todayMood, selectedMood]);
 
   if (isLoading) {
     return (
