@@ -11,7 +11,7 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-background via-background to-secondary/20">
       <Navigation />
-      
+
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Welcome Section */}
@@ -20,7 +20,10 @@ export default function Dashboard() {
             <h2 className="text-3xl font-bold text-foreground mb-2">
               Good morning, <span data-testid="text-user-name">Jordan</span> 🌅
             </h2>
-            <p className="text-muted-foreground text-lg">How are you feeling today? Take a moment to check in with yourself.</p>
+            <p className="text-muted-foreground text-lg">
+              How are you feeling today? Take a moment to check in with yourself
+              today.
+            </p>
           </div>
         </div>
 
@@ -56,7 +59,7 @@ export default function Dashboard() {
       </main>
 
       {/* Floating Action Button */}
-      <button 
+      <button
         className="fixed bottom-6 right-6 w-14 h-14 bg-primary text-primary-foreground rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-200 flex items-center justify-center z-40"
         data-testid="button-quick-add"
       >
@@ -66,19 +69,31 @@ export default function Dashboard() {
       {/* Mobile Navigation (Hidden on Desktop) */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-card border-t border-border z-30">
         <div className="flex items-center justify-around py-2">
-          <button className="flex flex-col items-center py-2 px-3 text-primary" data-testid="mobile-nav-home">
+          <button
+            className="flex flex-col items-center py-2 px-3 text-primary"
+            data-testid="mobile-nav-home"
+          >
             <span className="text-lg mb-1">🏠</span>
             <span className="text-xs font-medium">Home</span>
           </button>
-          <button className="flex flex-col items-center py-2 px-3 text-muted-foreground hover:text-primary transition-colors" data-testid="mobile-nav-journal">
+          <button
+            className="flex flex-col items-center py-2 px-3 text-muted-foreground hover:text-primary transition-colors"
+            data-testid="mobile-nav-journal"
+          >
             <span className="text-lg mb-1">📖</span>
             <span className="text-xs">Journal</span>
           </button>
-          <button className="flex flex-col items-center py-2 px-3 text-muted-foreground hover:text-primary transition-colors" data-testid="mobile-nav-insights">
+          <button
+            className="flex flex-col items-center py-2 px-3 text-muted-foreground hover:text-primary transition-colors"
+            data-testid="mobile-nav-insights"
+          >
             <span className="text-lg mb-1">📊</span>
             <span className="text-xs">Insights</span>
           </button>
-          <button className="flex flex-col items-center py-2 px-3 text-muted-foreground hover:text-primary transition-colors" data-testid="mobile-nav-calendar">
+          <button
+            className="flex flex-col items-center py-2 px-3 text-muted-foreground hover:text-primary transition-colors"
+            data-testid="mobile-nav-calendar"
+          >
             <span className="text-lg mb-1">📅</span>
             <span className="text-xs">Calendar</span>
           </button>
